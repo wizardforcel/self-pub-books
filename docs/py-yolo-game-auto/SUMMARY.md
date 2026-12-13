@@ -1,4 +1,4 @@
-+   [《Python YOLO 游戏搬砖实战教程》](README.md)
++   [《Python YOLO 游戏自动化实战》](README.md)
 +   [第 1 章 搬砖脚本的技术结构](ch01.md)
 +   [第 2 章 环境搭建](ch02.md)
 +   [第 3 章 YOLO 原理与模型结构：搬砖脚本需要理解到什么程度](ch03.md)
