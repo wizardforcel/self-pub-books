@@ -1,0 +1,6 @@
+label_cache/
+*.png
+*.csv
+__pycache__/
+*.pyc
+.venv/
